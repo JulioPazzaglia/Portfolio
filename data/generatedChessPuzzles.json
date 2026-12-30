@@ -1,0 +1,780 @@
+[
+  {
+    "id": "historical-a76a186a4d21",
+    "title": "Kermur Sire De Legal vs. Saint Brie",
+    "players": "Kermur Sire De Legal vs. Saint Brie",
+    "year": "1750",
+    "startFen": "r1bqkbnr/ppp2ppp/2np4/4p3/2B1P3/2N2N2/PPPP1PPP/2BQK2R b Kkq - 3 4",
+    "targetFen": "r2q1bnr/ppp1kBpp/2np4/3NN3/4P3/8/PPPP1PPP/2BbK2R b K - 2 7",
+    "originalMoves": 6,
+    "solution": [
+      "Bg4",
+      "Nxe5",
+      "Bxd1",
+      "Bxf7+",
+      "Ke7",
+      "Nd5#"
+    ],
+    "sourceUrl": "https://lichess.org/study/KxjqQ7zP/YzMHt8fY"
+  },
+  {
+    "id": "historical-b7b094cfe14a",
+    "title": "Thomas Bowdler vs. Henry Seymour Conway",
+    "players": "Thomas Bowdler vs. Henry Seymour Conway",
+    "year": "1788",
+    "startFen": "r1b3nr/p2n3p/kp1B4/3B4/1p1PP3/6Q1/P1PK2PP/7q w - - 0 20",
+    "targetFen": "r1b3nr/p2n3p/1p6/kQ1B4/2PPP3/8/P2K2PP/7q b - - 3 23",
+    "originalMoves": 7,
+    "solution": [
+      "Bxb4",
+      "Kb5",
+      "c4+",
+      "Kxb4",
+      "Qb3+",
+      "Ka5",
+      "Qb5#"
+    ],
+    "sourceUrl": "https://lichess.org/study/KxjqQ7zP/OKXAd0ZC"
+  },
+  {
+    "id": "historical-8c9254324b87",
+    "title": "Francis Andreas Philidor vs. John M Bruehl",
+    "players": "Francis Andreas Philidor vs. John M Bruehl",
+    "year": "1789",
+    "startFen": "r1k3r1/pppnb1p1/B3N3/3QP2p/3P3q/4B3/PPP2P2/R3K3 b Q - 2 17",
+    "targetFen": "1rk3r1/ppQn2p1/B3N3/4P1bp/3P3q/8/PPP2P2/R3K3 b Q - 0 20",
+    "originalMoves": 6,
+    "solution": [
+      "Rb8",
+      "Qc6",
+      "Bd8",
+      "Bg5",
+      "Bxg5",
+      "Qxc7#"
+    ],
+    "sourceUrl": "https://lichess.org/study/KxjqQ7zP/tnuHOBkQ"
+  },
+  {
+    "id": "historical-7ab508d0ae50",
+    "title": "Andrew Smith vs. Fran�ois Andr� Philidor",
+    "players": "Andrew Smith vs. Fran�ois Andr� Philidor",
+    "year": "1790",
+    "startFen": "8/2bk4/2p1p3/pp1p2pr/4Pn2/P1P2P2/1P5K/4R1R1 w - - 0 32",
+    "targetFen": "8/2bk4/2p1p3/pp1p2p1/4P1Kr/P1P2P1n/1P6/4R1R1 w - - 4 34",
+    "originalMoves": 4,
+    "solution": [
+      "Kg3",
+      "Nh3+",
+      "Kg4",
+      "Rh4#"
+    ],
+    "sourceUrl": "https://lichess.org/study/KxjqQ7zP/NJggOkZQ"
+  },
+  {
+    "id": "historical-218de348c1d8",
+    "title": "George Atwood vs. Jonathan Wilson",
+    "players": "George Atwood vs. Jonathan Wilson",
+    "year": "1801",
+    "startFen": "2r3r1/1p2k3/1b1QPp2/p1p2P1p/6pP/1qP5/1P1R1P2/4R1K1 b - - 1 30",
+    "targetFen": "2r2kr1/1p3Q2/1b2Pp2/p1p2P1p/6pP/1qP5/1P1R1P2/4R1K1 b - - 5 32",
+    "originalMoves": 4,
+    "solution": [
+      "Ke8",
+      "Qd7+",
+      "Kf8",
+      "Qf7#"
+    ],
+    "sourceUrl": "https://lichess.org/study/KxjqQ7zP/BxZye5GX"
+  },
+  {
+    "id": "historical-71d7f8fb2c64",
+    "title": "Napoleon Bonaparte vs. Madame De Remusat",
+    "players": "Napoleon Bonaparte vs. Madame De Remusat",
+    "year": "1804",
+    "startFen": "r1bq1b1r/ppp4p/2nk2pn/3Np1N1/8/5Q1P/PPPP1PP1/R1B1KB1R w KQ - 1 11",
+    "targetFen": "r1bq1b1r/ppp4p/2n3pn/4p3/3kN3/3Q3P/PPPP1PP1/R1B1K2R b KQ - 3 14",
+    "originalMoves": 7,
+    "solution": [
+      "Ne4+",
+      "Kxd5",
+      "Bc4+",
+      "Kxc4",
+      "Qb3+",
+      "Kd4",
+      "Qd3#"
+    ],
+    "sourceUrl": "https://lichess.org/study/KxjqQ7zP/JEZke3tf"
+  },
+  {
+    "id": "historical-9e7f23c468e3",
+    "title": "Napoleon Bonaparte vs. Henri Gatien Bertrand",
+    "players": "Napoleon Bonaparte vs. Henri Gatien Bertrand",
+    "year": "1820",
+    "startFen": "r1bk2Br/1pppB1pp/8/p3P3/4P3/1Q6/P5PP/qN5K b - - 0 16",
+    "targetFen": "r1bk1QBr/1ppp2pp/8/p3P3/4P3/8/P5PP/qN5K b - - 3 18",
+    "originalMoves": 4,
+    "solution": [
+      "Kxe7",
+      "Qf7+",
+      "Kd8",
+      "Qf8#"
+    ],
+    "sourceUrl": "https://lichess.org/study/KxjqQ7zP/9gfTEIVX"
+  },
+  {
+    "id": "historical-715d206aee6b",
+    "title": "W Schwartz vs. Lionel Adalbert Bagration Felix Kieseritzky",
+    "players": "W Schwartz vs. Lionel Adalbert Bagration Felix Kieseritzky",
+    "year": "1842",
+    "startFen": "rn2Qbnr/pp2p2p/2k1P1p1/3N1p2/2BP4/8/P2BKPPP/7q b - - 4 17",
+    "targetFen": "rn3bnr/pp2pQ1p/5kp1/5p2/2BP1B2/8/P3KPPP/7q b - - 1 20",
+    "originalMoves": 6,
+    "solution": [
+      "Kd6",
+      "Bf4+",
+      "Kxe6",
+      "Nf6+",
+      "Kxf6",
+      "Qf7#"
+    ],
+    "sourceUrl": "https://lichess.org/study/KxjqQ7zP/LKFFK6Bb"
+  },
+  {
+    "id": "historical-b61b161c2210",
+    "title": "F Alexander Hoffmann vs. Alexander Petrov",
+    "players": "F Alexander Hoffmann vs. Alexander Petrov",
+    "year": "1844",
+    "startFen": "r5k1/ppp3pp/3pb3/5rK1/8/8/PB3bPP/RN1Q3R w - - 2 19",
+    "targetFen": "r5k1/ppp3p1/3pb3/7p/8/5r1K/PB3bPP/RN1Q3R w - - 2 21",
+    "originalMoves": 4,
+    "solution": [
+      "Kg4",
+      "h5+",
+      "Kh3",
+      "Rf3#"
+    ],
+    "sourceUrl": "https://lichess.org/study/KxjqQ7zP/wmzb2bBO"
+  },
+  {
+    "id": "historical-4be3b199ad55",
+    "title": "Louis Paulsen vs. Paul Morphy",
+    "players": "Louis Paulsen vs. Paul Morphy",
+    "year": "1857",
+    "startFen": "6k1/p1p2ppp/2p4r/8/1P1P4/2P5/4rb1P/R1B2R1K b - - 0 28",
+    "targetFen": "6k1/p1p2ppp/2p5/8/1P1P4/2P1B3/6rr/R4RK1 w - - 2 31",
+    "originalMoves": 5,
+    "solution": [
+      "Be3",
+      "Bxe3",
+      "Rhxh2+",
+      "Kg1",
+      "Reg2#"
+    ],
+    "sourceUrl": "https://lichess.org/study/KxjqQ7zP/Gexc512n"
+  },
+  {
+    "id": "historical-c660d2ae26df",
+    "title": "J Smith vs. George H Derrickson",
+    "players": "J Smith vs. George H Derrickson",
+    "year": "1860",
+    "startFen": "r2Bk3/ppp2pp1/2np4/4p3/2B1P1n1/3P1N2/PPP1KpP1/RN1r4 w q - 0 15",
+    "targetFen": "r2Bk3/ppp2pp1/3p4/4p3/2B1P3/3Pn3/PPPNnpP1/RNK5 w q - 3 18",
+    "originalMoves": 6,
+    "solution": [
+      "Nfd2",
+      "Nd4+",
+      "Kxd1",
+      "Ne3+",
+      "Kc1",
+      "Ne2#"
+    ],
+    "sourceUrl": "https://lichess.org/study/KxjqQ7zP/oHS6Jt8Z"
+  },
+  {
+    "id": "historical-11d620eaacdc",
+    "title": "NN vs. Henry Edward Bird",
+    "players": "NN vs. Henry Edward Bird",
+    "year": "1888",
+    "startFen": "N1bk4/pp1p1ppp/8/2b5/3n3q/5Q2/PPP2RPP/RNB1rBK1 w - - 3 13",
+    "targetFen": "N1bk4/pp1p1Qpp/8/2b5/7q/6n1/PPP3PP/RNB2R1K w - - 1 16",
+    "originalMoves": 6,
+    "solution": [
+      "Qxf7",
+      "Ne2+",
+      "Kh1",
+      "Rxf1+",
+      "Rxf1",
+      "Ng3#"
+    ],
+    "sourceUrl": "https://lichess.org/study/KxjqQ7zP/cngtAths"
+  },
+  {
+    "id": "historical-d5808cea4744",
+    "title": "Mikhail Chigorin vs. Wilhelm Steinitz",
+    "players": "Mikhail Chigorin vs. Wilhelm Steinitz",
+    "year": "1892",
+    "startFen": "8/pp2R2p/2p3rk/3p1Q2/P2b2P1/8/5P1P/6K1 b - - 2 34",
+    "targetFen": "8/pp5p/5R1k/2pp4/P5Q1/8/5P1P/6K1 b - - 0 37",
+    "originalMoves": 6,
+    "solution": [
+      "Rxg4+",
+      "Qxg4",
+      "c5",
+      "Re6+",
+      "Bf6",
+      "Rxf6#"
+    ],
+    "sourceUrl": "https://lichess.org/study/KxjqQ7zP/nAnFqr4L"
+  },
+  {
+    "id": "historical-67c1dd25b92b",
+    "title": "Wilhelm Steinitz vs. Mikhail Chigorin",
+    "players": "Wilhelm Steinitz vs. Mikhail Chigorin",
+    "year": "1892",
+    "startFen": "4rr2/1ppb4/2q2kpB/p7/3n4/1BP5/PP3PP1/2K4Q w - - 4 27",
+    "targetFen": "4rr2/1ppb4/2q3pB/p4k2/3Q2P1/1BP5/PP3P2/2K5 b - - 0 29",
+    "originalMoves": 5,
+    "solution": [
+      "Qh4+",
+      "Ke5",
+      "Qxd4+",
+      "Kf5",
+      "g4#"
+    ],
+    "sourceUrl": "https://lichess.org/study/KxjqQ7zP/TDHKb98b"
+  },
+  {
+    "id": "historical-0207bfcb15af",
+    "title": "Henry Edward Bird vs. Emanuel Lasker",
+    "players": "Henry Edward Bird vs. Emanuel Lasker",
+    "year": "1892",
+    "startFen": "rnb1k1nr/pppp1ppp/8/8/1bB1P3/5N1q/PB2KP1P/RN1Q2R1 w kq - 4 9",
+    "targetFen": "rnbk3r/ppppnBBp/4N3/8/1b2P2q/8/P3KP1P/RN1Q2R1 b - - 4 12",
+    "originalMoves": 7,
+    "solution": [
+      "Bxf7+",
+      "Kd8",
+      "Bxg7",
+      "Ne7",
+      "Ng5",
+      "Qh4",
+      "Ne6#"
+    ],
+    "sourceUrl": "https://lichess.org/study/KxjqQ7zP/lx0HTZuN"
+  },
+  {
+    "id": "historical-4053cf7b89e6",
+    "title": "Jacques Mieses vs. Johannes Wilhelm Ohquist",
+    "players": "Jacques Mieses vs. Johannes Wilhelm Ohquist",
+    "year": "1895",
+    "startFen": "r2qkbnr/ppp1pppp/8/3PN3/8/2N5/PPP2PPP/R1BbKB1R w KQkq - 0 8",
+    "targetFen": "r2k1bnr/pPq1pNpp/8/1B6/8/2N5/PPP2PPP/R1BbK2R b KQ - 0 11",
+    "originalMoves": 7,
+    "solution": [
+      "Bb5+",
+      "c6",
+      "dxc6",
+      "Qc7",
+      "cxb7+",
+      "Kd8",
+      "Nxf7#"
+    ],
+    "sourceUrl": "https://lichess.org/study/KxjqQ7zP/c6RmuDG2"
+  },
+  {
+    "id": "historical-3d2cbe193bda",
+    "title": "Harry Nelson Pillsbury vs. Siegbert Tarrasch",
+    "players": "Harry Nelson Pillsbury vs. Siegbert Tarrasch",
+    "year": "1895",
+    "startFen": "8/3n3p/7k/6p1/1p1PpQ2/1rp1P2P/8/7K w - - 0 50",
+    "targetFen": "8/7Q/8/6pk/1p1Pp3/1r2P2P/2p5/7K b - - 0 52",
+    "originalMoves": 5,
+    "solution": [
+      "Qd6+",
+      "Kh5",
+      "Qxd7",
+      "c2",
+      "Qxh7#"
+    ],
+    "sourceUrl": "https://lichess.org/study/KxjqQ7zP/nvV4yUnU"
+  },
+  {
+    "id": "historical-c7beb3e740ee",
+    "title": "Georg Rotlevi vs. Akiba Rubinstein",
+    "players": "Georg Rotlevi vs. Akiba Rubinstein",
+    "year": "1907",
+    "startFen": "6k1/5ppp/pb2p3/1p2P3/1P2bPnP/P1r5/1B4QP/R4R1K b - - 1 25",
+    "targetFen": "6k1/5ppp/p3p3/1p2P3/PP1b1PnP/5b2/6Qr/R6K w - - 0 29",
+    "originalMoves": 7,
+    "solution": [
+      "Rh3",
+      "Bd4",
+      "Bxd4",
+      "Rf3",
+      "Bxf3",
+      "a4",
+      "Rxh2#"
+    ],
+    "sourceUrl": "https://lichess.org/study/eSvXUpbM/NVgahaRm"
+  },
+  {
+    "id": "historical-d1eef586fc8a",
+    "title": "Frank James Marshall vs. Jose Raul Capablanca",
+    "players": "Frank James Marshall vs. Jose Raul Capablanca",
+    "year": "1909",
+    "startFen": "8/7k/6p1/5p2/5P1K/2P1r3/6b1/8 w - - 0 52",
+    "targetFen": "8/6k1/6p1/2P2pKr/5P2/8/6b1/8 w - - 1 55",
+    "originalMoves": 6,
+    "solution": [
+      "Kg5",
+      "Kg7",
+      "c4",
+      "Rh3",
+      "c5",
+      "Rh5#"
+    ],
+    "sourceUrl": "https://lichess.org/study/eSvXUpbM/a09ZBqUo"
+  },
+  {
+    "id": "historical-9014b2db6dc9",
+    "title": "Stefan Levitsky vs. Frank James Marshall",
+    "players": "Stefan Levitsky vs. Frank James Marshall",
+    "year": "1912",
+    "startFen": "5rk1/pp4pp/4p2r/4R1Q1/3n4/2q4B/P1P2PPP/5RK1 b - - 6 22",
+    "targetFen": "6k1/pp4pp/4p3/2R3Q1/8/6Pr/P1P1n1PP/5r1K w - - 0 26",
+    "originalMoves": 7,
+    "solution": [
+      "Rxh3",
+      "Rc5",
+      "Qg3",
+      "fxg3",
+      "Ne2+",
+      "Kh1",
+      "Rxf1#"
+    ],
+    "sourceUrl": "https://lichess.org/study/eSvXUpbM/Hq1ZAbNY"
+  },
+  {
+    "id": "historical-321d4d7e193f",
+    "title": "Aron Nimzowitsch vs. Siegbert Tarrasch",
+    "players": "Aron Nimzowitsch vs. Siegbert Tarrasch",
+    "year": "1914",
+    "startFen": "5rk1/p6p/6p1/2pP4/4PK2/1PQ5/PB4q1/2R2b2 w - - 1 30",
+    "targetFen": "4r1k1/p2K3p/6p1/1bpP4/4P3/1PQ5/PB5q/2R5 w - - 7 33",
+    "originalMoves": 6,
+    "solution": [
+      "Ke5",
+      "Qh2+",
+      "Ke6",
+      "Re8+",
+      "Kd7",
+      "Bb5#"
+    ],
+    "sourceUrl": "https://lichess.org/study/eSvXUpbM/kqXN5UMY"
+  },
+  {
+    "id": "historical-71f67e0914f7",
+    "title": "Alexander Steinkuehler vs. Joseph Henry Blackburne",
+    "players": "Alexander Steinkuehler vs. Joseph Henry Blackburne",
+    "year": "1863",
+    "startFen": "r1b2r1k/pp4pp/3p4/3B4/8/1QN3Pn/PP3q1P/R3R2K b - - 1 20",
+    "targetFen": "r4r1k/pp4pp/3p4/3B4/8/1QN3Pb/PP3nKP/R5R1 w - - 3 23",
+    "originalMoves": 5,
+    "solution": [
+      "Qg1+",
+      "Rxg1",
+      "Nf2+",
+      "Kg2",
+      "Bh3#"
+    ],
+    "sourceUrl": "https://lichess.org/study/eSvXUpbM/oAQPbZqR"
+  },
+  {
+    "id": "historical-91b6c0537168",
+    "title": "Richard Reti vs. Efim Bogoljubov",
+    "players": "Richard Reti vs. Efim Bogoljubov",
+    "year": "1924",
+    "startFen": "7k/p3R1p1/1pp3Bp/2P2Q2/8/1P4P1/P2r2KP/8 w - - 3 31",
+    "targetFen": "4R1Qk/p5p1/2p3Bp/1pP5/8/1P4PK/P6P/8 b - - 0 34",
+    "originalMoves": 7,
+    "solution": [
+      "Kh3",
+      "Rd8",
+      "Qf7",
+      "Rg8",
+      "Re8",
+      "b5",
+      "Qxg8#"
+    ],
+    "sourceUrl": "https://lichess.org/study/eSvXUpbM/2qcdmLqB"
+  },
+  {
+    "id": "historical-87147afb852f",
+    "title": "Glucksberg vs. Miguel Najdorf",
+    "players": "Glucksberg vs. Miguel Najdorf",
+    "year": "1929",
+    "startFen": "r1b2rk1/pp4pp/2p3n1/3p1pN1/2P5/3BPKP1/PP5q/R1BQ1RN1 b - - 3 19",
+    "targetFen": "r4rk1/pp4p1/2p5/3pP1Np/2P3K1/3B2P1/PP5q/R1BQ1RN1 w - - 0 23",
+    "originalMoves": 7,
+    "solution": [
+      "f4",
+      "exf4",
+      "Bg4+",
+      "Kxg4",
+      "Ne5+",
+      "fxe5",
+      "h5#"
+    ],
+    "sourceUrl": "https://lichess.org/study/eSvXUpbM/Z3JcNBEg"
+  },
+  {
+    "id": "historical-0f1c86223be7",
+    "title": "Paul Keres vs. Vladimir Petrov",
+    "players": "Paul Keres vs. Vladimir Petrov",
+    "year": "1940",
+    "startFen": "r1b3k1/ppp2r2/6p1/3n3p/2B3qP/4Q3/PBP5/2KR3R b - - 1 21",
+    "targetFen": "r1b2rk1/pp6/2p3Q1/3R3p/2q4P/8/PBP5/2K4R b - - 0 24",
+    "originalMoves": 6,
+    "solution": [
+      "c6",
+      "Rxd5",
+      "Qxc4",
+      "Qe8+",
+      "Rf8",
+      "Qxg6#"
+    ],
+    "sourceUrl": "https://lichess.org/study/eSvXUpbM/koZPpzCV"
+  },
+  {
+    "id": "historical-319482d54e89",
+    "title": "Efim Geller vs. Max Euwe",
+    "players": "Efim Geller vs. Max Euwe",
+    "year": "1953",
+    "startFen": "2R5/p2pk1p1/5p1B/1p6/3Pb3/P4qNP/6r1/4K3 b - - 0 30",
+    "targetFen": "2R5/p2pk1p1/5p1B/1p6/3P4/P4b1P/6r1/2K1q3 w - - 4 33",
+    "originalMoves": 5,
+    "solution": [
+      "Qxg3+",
+      "Kd1",
+      "Bf3+",
+      "Kc1",
+      "Qe1#"
+    ],
+    "sourceUrl": "https://lichess.org/study/daOPuS07/p5AF5l5U"
+  },
+  {
+    "id": "historical-e7f063ff6186",
+    "title": "Paul Keres vs. Laszlo Szabo",
+    "players": "Paul Keres vs. Laszlo Szabo",
+    "year": "1955",
+    "startFen": "1r2r3/3b1pk1/p1p1p2p/q3P3/5Q1P/2NB4/PPP3P1/2K5 w - - 0 22",
+    "targetFen": "1r2r2k/3b3Q/p1p1p1Bp/q3P3/7P/2N5/PPP3P1/2K5 b - - 2 25",
+    "originalMoves": 7,
+    "solution": [
+      "Qf6+",
+      "Kf8",
+      "Bg6",
+      "Kg8",
+      "Qxf7+",
+      "Kh8",
+      "Qh7#"
+    ],
+    "sourceUrl": "https://lichess.org/study/daOPuS07/V9aHVnE3"
+  },
+  {
+    "id": "historical-534fd9a9a664",
+    "title": "Lev Polugaevsky vs. Rashid Gibiatovich Nezhmetdinov",
+    "players": "Lev Polugaevsky vs. Rashid Gibiatovich Nezhmetdinov",
+    "year": "1958",
+    "startFen": "r5k1/p5bp/8/1K1p4/Pn4p1/1P1n1rP1/1B2N2R/R2Q4 b - - 1 32",
+    "targetFen": "1r4k1/p5bp/K1n5/2np4/P5p1/1P3rP1/1B2N2R/R2Q4 w - - 6 35",
+    "originalMoves": 5,
+    "solution": [
+      "Rb8+",
+      "Ka5",
+      "Nc6+",
+      "Ka6",
+      "Nc5#"
+    ],
+    "sourceUrl": "https://lichess.org/study/daOPuS07/VVcgMoXi"
+  },
+  {
+    "id": "historical-67f4af14c06f",
+    "title": "Viktor Korchnoi vs. Mikhail Tal",
+    "players": "Viktor Korchnoi vs. Mikhail Tal",
+    "year": "1962",
+    "startFen": "1r6/q2PPk1p/6pB/4Q1K1/6P1/1p6/1p6/8 b - - 0 54",
+    "targetFen": "1r2kQ2/3qP2p/6pB/6K1/6P1/1p6/1p6/8 b - - 3 56",
+    "originalMoves": 4,
+    "solution": [
+      "Qxd7",
+      "Qf6+",
+      "Ke8",
+      "Qf8#"
+    ],
+    "sourceUrl": "https://lichess.org/study/daOPuS07/9rulXNxP"
+  },
+  {
+    "id": "historical-ef8001dd9d80",
+    "title": "Robert James Fischer vs. Lhamsuren Myagmarsuren",
+    "players": "Robert James Fischer vs. Lhamsuren Myagmarsuren",
+    "year": "1967",
+    "startFen": "2r2qk1/r4p1p/b3pBpQ/n3P2P/p2p3R/P5P1/2p2PB1/R5K1 w - - 2 31",
+    "targetFen": "2r2q2/r4p2/b3pBk1/n3P3/p2pB2R/P5P1/2p2P2/R5K1 b - - 1 33",
+    "originalMoves": 5,
+    "solution": [
+      "Qxh7+",
+      "Kxh7",
+      "hxg6+",
+      "Kxg6",
+      "Be4#"
+    ],
+    "sourceUrl": "https://lichess.org/study/daOPuS07/z9vtmGJK"
+  },
+  {
+    "id": "historical-6635710d903c",
+    "title": "Bent Larsen vs. Boris Spassky",
+    "players": "Bent Larsen vs. Boris Spassky",
+    "year": "1970",
+    "startFen": "2kr4/ppp2pp1/2p5/2b2b2/2P1pPPq/1P2P3/PBQPB1p1/RN1K1R2 b - - 3 17",
+    "targetFen": "2kr4/ppp2pp1/2p5/2b5/2P1pPb1/1P2P3/PBQPB3/RN1K3q w - - 2 20",
+    "originalMoves": 5,
+    "solution": [
+      "gxf1=Q+",
+      "Bxf1",
+      "Bxg4+",
+      "Be2",
+      "Qh1#"
+    ],
+    "sourceUrl": "https://lichess.org/study/daOPuS07/R7fE5fq7"
+  },
+  {
+    "id": "historical-c4ec4b5561da",
+    "title": "Vladimir Bagirov vs. Eduard Gufeld",
+    "players": "Vladimir Bagirov vs. Eduard Gufeld",
+    "year": "1973",
+    "startFen": "7k/2p2Q1p/p2p4/1q1n3P/3PP1P1/2p5/2K5/3R2R1 b - - 6 33",
+    "targetFen": "7k/2p2Q1p/p2p4/1q1n3P/2KPP1P1/2p5/8/3R2R1 w - - 11 36",
+    "originalMoves": 5,
+    "solution": [
+      "Qe2+",
+      "Kb3",
+      "Qb2+",
+      "Kc4",
+      "Qb5#"
+    ],
+    "sourceUrl": "https://lichess.org/study/daOPuS07/PutyV9Dm"
+  },
+  {
+    "id": "historical-cdcd7e845801",
+    "title": "Raymond Keene vs. Anthony Miles",
+    "players": "Raymond Keene vs. Anthony Miles",
+    "year": "1976",
+    "startFen": "2rqr3/pb5k/1p2pbQB/4P3/8/P5R1/1P3PPP/R5K1 b - - 0 24",
+    "targetFen": "2rqr2k/pb4Q1/1p2p3/4P3/8/P5R1/1P3PPP/R5K1 b - - 0 26",
+    "originalMoves": 4,
+    "solution": [
+      "Kh8",
+      "Bg7+",
+      "Bxg7",
+      "Qxg7#"
+    ],
+    "sourceUrl": "https://lichess.org/study/daOPuS07/jQBDVeMR"
+  },
+  {
+    "id": "historical-e89ae2adbba9",
+    "title": "NN vs. Emil Joseph Diemer",
+    "players": "NN vs. Emil Joseph Diemer",
+    "year": "1978",
+    "startFen": "Q3k2r/p1pn2pp/3b4/3Pq3/4n1b1/1N6/PPP3PP/RNB1KB1R b KQk - 0 13",
+    "targetFen": "7Q/p1pn1kpp/8/3P4/4n1b1/1N4b1/PPP3P1/RNB1KB1R w KQ - 0 16",
+    "originalMoves": 5,
+    "solution": [
+      "Kf7",
+      "Qxh8",
+      "Qg3+",
+      "hxg3",
+      "Bxg3#"
+    ],
+    "sourceUrl": "https://lichess.org/study/daOPuS07/gw4HoSxQ"
+  },
+  {
+    "id": "historical-d4974666ccec",
+    "title": "Christophe van de Loo vs. M Hesseling",
+    "players": "Christophe van de Loo vs. M Hesseling",
+    "year": "1983",
+    "startFen": "K1Q5/1R3k2/2P5/P7/6R1/8/7p/8 b - - 0 51",
+    "targetFen": "K4Q2/8/2P1k1R1/PR6/8/8/8/7q b - - 3 54",
+    "originalMoves": 6,
+    "solution": [
+      "Kf6",
+      "Rb5",
+      "h1=Q",
+      "Qf8+",
+      "Ke6",
+      "Rg6#"
+    ],
+    "sourceUrl": "https://lichess.org/study/daOPuS07/StpAlPMl"
+  },
+  {
+    "id": "historical-f5d3be5e1488",
+    "title": "Anatoly Karpov vs. Garry Kasparov",
+    "players": "Anatoly Karpov vs. Garry Kasparov",
+    "year": "1985",
+    "startFen": "4r3/5pk1/7p/8/1p4P1/1P1R2P1/1N1N1qBP/3r3K w - - 0 40",
+    "targetFen": "8/5pk1/7p/8/1p4P1/1P1R2P1/7P/3N1q1K w - - 0 43",
+    "originalMoves": 6,
+    "solution": [
+      "Nxd1",
+      "Re1+",
+      "Nf1",
+      "Rxf1+",
+      "Bxf1",
+      "Qxf1#"
+    ],
+    "sourceUrl": "https://lichess.org/study/daOPuS07/OxvnN6QC"
+  },
+  {
+    "id": "historical-05da4c5249f1",
+    "title": "Nigel Short vs. Jan Timman",
+    "players": "Nigel Short vs. Jan Timman",
+    "year": "1991",
+    "startFen": "4rrk1/1bpR1p2/1pq1pQp1/p3P2p/P1PR1K1P/5N2/2P2PP1/8 b - - 5 33",
+    "targetFen": "4rrk1/2pb1pQ1/1p2p1pK/p3P2p/P1PR3P/5q2/2P2PP1/8 b - - 1 36",
+    "originalMoves": 6,
+    "solution": [
+      "Bc8",
+      "Kg5",
+      "Bxd7",
+      "Kh6",
+      "Qxf3",
+      "Qg7#"
+    ],
+    "sourceUrl": "https://lichess.org/study/daOPuS07/qEgnh1v2"
+  },
+  {
+    "id": "historical-d486ce3b2ecd",
+    "title": "Sergey Karjakin vs. V Malinin",
+    "players": "Sergey Karjakin vs. V Malinin",
+    "year": "2002",
+    "startFen": "r4r2/ppp2p1p/2np1R2/6q1/6k1/2P5/P1P2Q1P/R6K w - - 0 22",
+    "targetFen": "r4r2/ppp2p1p/2np3R/7q/6Qk/2P5/P1P4P/6RK b - - 7 25",
+    "originalMoves": 7,
+    "solution": [
+      "Rg1+",
+      "Kh5",
+      "Qf3+",
+      "Kh4",
+      "Rh6+",
+      "Qh5",
+      "Qg4#"
+    ],
+    "sourceUrl": "https://lichess.org/study/emWIjAq0/bycMLtJi"
+  },
+  {
+    "id": "historical-b687ee207f63",
+    "title": "Michal Vladimirovich Krasenkow vs. Hikaru Nakamura",
+    "players": "Michal Vladimirovich Krasenkow vs. Hikaru Nakamura",
+    "year": "2007",
+    "startFen": "2b3k1/6pp/5p2/p1b5/2p3rK/5N2/P6P/1R6 w - - 0 33",
+    "targetFen": "2b2bk1/7p/5ppK/p7/2p3r1/5N2/P6P/1R6 w - - 2 35",
+    "originalMoves": 4,
+    "solution": [
+      "Kh5",
+      "g6+",
+      "Kh6",
+      "Bf8#"
+    ],
+    "sourceUrl": "https://lichess.org/study/emWIjAq0/HVOukaxy"
+  },
+  {
+    "id": "historical-a47df9efff74",
+    "title": "Anish Giri vs. Alexander Morozevich",
+    "players": "Anish Giri vs. Alexander Morozevich",
+    "year": "2012",
+    "startFen": "3k3r/r2nb1pp/p3PB2/1p1Q4/q7/6P1/5PKP/1NR5 w - - 10 24",
+    "targetFen": "1QRk3r/4b1pp/p3P3/1p6/q2B4/6P1/5PKP/1N6 b - - 0 27",
+    "originalMoves": 7,
+    "solution": [
+      "Bd4",
+      "Rc7",
+      "Qa8+",
+      "Nb8",
+      "Qxb8+",
+      "Rc8",
+      "Rxc8#"
+    ],
+    "sourceUrl": "https://lichess.org/study/emWIjAq0/yb9uC5NI"
+  },
+  {
+    "id": "historical-d669b692d43e",
+    "title": "Jorden van Foreest vs. Jinshi Bai",
+    "players": "Jorden van Foreest vs. Jinshi Bai",
+    "year": "2015",
+    "startFen": "r7/1bqr1k1R/p7/2p3Q1/8/5P2/PPP3P1/2K5 b - - 4 28",
+    "targetFen": "r5kR/1bqr4/p4Q2/2p5/8/5P2/PPP3P1/2K5 b - - 10 31",
+    "originalMoves": 6,
+    "solution": [
+      "Ke6",
+      "Rh6+",
+      "Kf7",
+      "Qf6+",
+      "Kg8",
+      "Rh8#"
+    ],
+    "sourceUrl": "https://lichess.org/study/emWIjAq0/2McUBA9s"
+  },
+  {
+    "id": "historical-01df71c17ec5",
+    "title": "Carlsen, Magnus vs. Karjakin, Sergey",
+    "players": "Carlsen, Magnus vs. Karjakin, Sergey",
+    "year": "2016",
+    "startFen": "6k1/4bpp1/1p1p4/5R1P/4PQ2/5P2/r4q1P/2R4K w - - 3 49",
+    "targetFen": "2R5/4bR1k/1p1p3p/7P/4P3/5P2/r4q1P/7K b - - 0 51",
+    "originalMoves": 5,
+    "solution": [
+      "Rc8+",
+      "Kh7",
+      "Qh6+",
+      "gxh6",
+      "Rxf7#"
+    ],
+    "sourceUrl": "https://lichess.org/study/emWIjAq0/BImfeitk"
+  },
+  {
+    "id": "historical-40347652d944",
+    "title": "Fedoseev, Vladimir vs. Carlsen, Magnus",
+    "players": "Fedoseev, Vladimir vs. Carlsen, Magnus",
+    "year": "2021",
+    "startFen": "8/5k2/1p1p2p1/3PnbPp/2P5/5P2/3qBP2/4NK1Q w - - 1 42",
+    "targetFen": "8/5k2/1p1p2p1/3P2Pp/2P5/3q1n2/5PN1/6KQ w - - 0 45",
+    "originalMoves": 6,
+    "solution": [
+      "Ng2",
+      "Bd3",
+      "Bxd3",
+      "Qxd3+",
+      "Kg1",
+      "Nxf3#"
+    ],
+    "sourceUrl": "https://lichess.org/study/emWIjAq0/hnTQTYrg"
+  },
+  {
+    "id": "historical-1c4a3d4203ce",
+    "title": "Liren, Ding vs. Nepomniachtchi, Ian",
+    "players": "Liren, Ding vs. Nepomniachtchi, Ian",
+    "year": "2023",
+    "startFen": "6Q1/R5pk/5pNp/3P1b1P/8/2P5/5PPK/8 b - - 0 49",
+    "targetFen": "5R2/5kp1/5pNp/3P3P/8/2P5/5PPK/8 b - - 2 52",
+    "originalMoves": 6,
+    "solution": [
+      "Kxg8",
+      "Ra8+",
+      "Bc8",
+      "Rxc8+",
+      "Kf7",
+      "Rf8#"
+    ],
+    "sourceUrl": "https://lichess.org/study/emWIjAq0/DW1TxSf5"
+  }
+]

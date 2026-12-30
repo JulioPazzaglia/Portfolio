@@ -4,7 +4,8 @@ import { useState } from "react";
 
 const NAV_LINKS = [
   { href: "#projects", label: "Proyectos" },
-  { href: "#about", label: "Sobre mí" },
+  { href: "#minigames", label: "Minijuegos" },
+  { href: "#skills", label: "Skills" },
   { href: "#contact", label: "Contacto" },
 ];
 
@@ -24,7 +25,9 @@ export default function Navbar() {
           jcp.exe
         </a>
 
-        <ul className="hidden items-center gap-1 sm:flex">
+        {/* Navegación desktop */}
+
+        <ul className="hidden items-center gap-1 md:flex">
           {NAV_LINKS.map((link) => (
             <li key={link.href}>
               <a
@@ -37,9 +40,11 @@ export default function Navbar() {
           ))}
         </ul>
 
+        {/* Botón menú mobile */}
+
         <button
           type="button"
-          className="border-3 border-line bg-panel px-3 py-1.5 font-mono text-sm shadow-window-sm sm:hidden"
+          className="border-3 border-line bg-panel px-3 py-1.5 font-mono text-sm shadow-window-sm md:hidden"
           aria-expanded={isMenuOpen}
           aria-controls="mobile-menu"
           onClick={() => setIsMenuOpen((open) => !open)}
@@ -48,13 +53,18 @@ export default function Navbar() {
         </button>
       </nav>
 
+      {/* Navegación mobile */}
+
       {isMenuOpen && (
         <ul
           id="mobile-menu"
-          className="flex flex-col border-t-3 border-line bg-paper sm:hidden"
+          className="flex flex-col border-t-3 border-line bg-paper md:hidden"
         >
           {NAV_LINKS.map((link) => (
-            <li key={link.href} className="border-b border-line/20">
+            <li
+              key={link.href}
+              className="border-b border-line/20"
+            >
               <a
                 href={link.href}
                 className="block px-6 py-3 font-mono text-sm uppercase tracking-wide"
