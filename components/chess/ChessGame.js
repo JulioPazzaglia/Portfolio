@@ -19,35 +19,19 @@ import ChessBoard from "./ChessBoard";
 import Button from "../ui/Button";
 import WindowFrame from "../ui/WindowFrame";
 
-// Actualizar el desafío vigente.
 function subscribeToDailyChallenge(callback) {
-  const interval = window.setInterval(
-    callback,
-    30_000
-  );
+  const interval = window.setInterval(callback, 30_000);
 
   window.addEventListener("focus", callback);
-  document.addEventListener(
-    "visibilitychange",
-    callback
-  );
+  document.addEventListener("visibilitychange", callback);
 
   return () => {
     window.clearInterval(interval);
-
-    window.removeEventListener(
-      "focus",
-      callback
-    );
-
-    document.removeEventListener(
-      "visibilitychange",
-      callback
-    );
+    window.removeEventListener("focus", callback);
+    document.removeEventListener("visibilitychange", callback);
   };
 }
 
-// Evitar diferencias entre servidor y navegador.
 function getServerPuzzleIndex() {
   return null;
 }
@@ -89,6 +73,38 @@ function sameMove(playerMove, originalMove) {
   );
 }
 
+// Evaluar las coincidencias del historial.
+function getMoveStatuses(playerHistory, originalMoves) {
+  const statuses = playerHistory.map(() => "neutral");
+  const usedOriginalMoves = new Set();
+
+  // Primera pasada: coincidencias exactas.
+  playerHistory.forEach((move, index) => {
+    if (sameMove(move, originalMoves[index])) {
+      statuses[index] = "correct";
+      usedOriginalMoves.add(index);
+    }
+  });
+
+  // Segunda pasada: movimientos correctos fuera de orden.
+  playerHistory.forEach((move, index) => {
+    if (statuses[index] === "correct") return;
+
+    const matchingIndex = originalMoves.findIndex(
+      (originalMove, originalIndex) =>
+        !usedOriginalMoves.has(originalIndex) &&
+        sameMove(move, originalMove)
+    );
+
+    if (matchingIndex !== -1) {
+      statuses[index] = "misplaced";
+      usedOriginalMoves.add(matchingIndex);
+    }
+  });
+
+  return statuses;
+}
+
 function getResultMessage(
   moveCount,
   originalCount,
@@ -103,7 +119,7 @@ function getResultMessage(
   }
 
   if (moveCount === originalCount) {
-    return "¡Felicidades! Replicaste la posición en la misma cantidad de movimientos.";
+    return "¡Felicidades! Igualaste la cantidad de movimientos de la partida original.";
   }
 
   return "¡Felicidades! Replicaste la posición. Ahora intentá igualar la partida original.";
@@ -113,14 +129,19 @@ function StatCard({
   label,
   children,
   className = "",
+  headerAction = null,
 }) {
   return (
     <div
       className={`min-w-0 border-3 border-line bg-panel px-3 py-2 ${className}`}
     >
-      <p className="font-mono text-[10px] uppercase tracking-wide text-muted">
-        {label}
-      </p>
+      <div className="flex items-center justify-between gap-2">
+        <p className="font-mono text-[10px] uppercase tracking-wide text-muted">
+          {label}
+        </p>
+
+        {headerAction}
+      </div>
 
       <div className="mt-1 font-display text-xl font-bold">
         {children}
@@ -129,21 +150,50 @@ function StatCard({
   );
 }
 
-function OriginalHistory({
+const MOVE_STYLES = {
+  correct: "text-green-700 dark:text-green-400",
+  misplaced: "text-yellow-700 dark:text-yellow-400",
+  neutral: "text-ink",
+  hidden: "text-muted",
+};
+
+const MOVE_DESCRIPTIONS = {
+  correct: "Movimiento original en el orden correcto",
+  misplaced: "Movimiento original en otro momento",
+  neutral: "Movimiento diferente de la partida original",
+  hidden: "Movimiento pendiente",
+};
+
+function MoveHistory({
   originalMoves,
   playerHistory,
-  revealAll,
+  showOriginal,
 }) {
+  const statuses = getMoveStatuses(
+    playerHistory,
+    originalMoves
+  );
+
+  const slotCount = showOriginal
+    ? originalMoves.length
+    : Math.max(
+        originalMoves.length,
+        playerHistory.length
+      );
+
   return (
     <div className="flex flex-wrap items-center gap-x-2 gap-y-1 font-mono text-sm font-medium sm:text-base">
-      {originalMoves.map((move, index) => {
-        const revealed =
-          revealAll || index < playerHistory.length;
 
-        const matches = sameMove(
-          playerHistory[index],
-          move
-        );
+      {Array.from({ length: slotCount }, (_, index) => {
+        const move = showOriginal
+          ? originalMoves[index]
+          : playerHistory[index];
+
+        const status = showOriginal
+          ? "neutral"
+          : move
+            ? statuses[index]
+            : "hidden";
 
         return (
           <span
@@ -151,28 +201,90 @@ function OriginalHistory({
             className="inline-flex shrink-0 items-center gap-2"
           >
             {index > 0 && (
-              <span className="text-muted">-</span>
+              <span
+                className="text-muted"
+                aria-hidden="true"
+              >
+                -
+              </span>
             )}
 
             <span
-              className={`min-w-[5ch] text-center ${
-                matches
-                  ? "text-green-700 dark:text-green-400"
-                  : revealed
-                    ? "text-ink"
-                    : "text-muted"
-              }`}
+              className={`min-w-[5ch] text-center ${MOVE_STYLES[status]}`}
               title={
-                matches
-                  ? "Coincide con la partida original"
-                  : undefined
+                showOriginal
+                  ? undefined
+                  : MOVE_DESCRIPTIONS[status]
               }
             >
-              {revealed ? move.san : "_____"}
+              {move ? move.san : "_____"}
+
+              {!showOriginal && (
+                <span className="sr-only">
+                  {` ${MOVE_DESCRIPTIONS[status]}`}
+                </span>
+              )}
             </span>
           </span>
         );
       })}
+
+    </div>
+  );
+}
+
+function HistoryRules() {
+  return (
+    <div
+      id="history-rules"
+      className="mt-3 border-t border-line pt-3 text-sm font-normal leading-relaxed"
+    >
+      <p>
+        Reconstruí la posición objetivo realizando
+        movimientos legales de ambos colores.
+      </p>
+
+      <ul className="mt-3 flex flex-col gap-2">
+
+        <li className="flex items-start gap-2">
+          <span className="font-mono font-bold text-green-700 dark:text-green-400">
+            Verde
+          </span>
+
+          <span>
+            Movimiento original en el orden correcto.
+          </span>
+        </li>
+
+        <li className="flex items-start gap-2">
+          <span className="font-mono font-bold text-yellow-700 dark:text-yellow-400">
+            Amarillo
+          </span>
+
+          <span>
+            Movimiento original realizado en otro momento.
+          </span>
+        </li>
+
+        <li className="flex items-start gap-2">
+          <span className="font-mono font-bold text-ink">
+            Neutro
+          </span>
+
+          <span>
+            Movimiento que no forma parte de la secuencia
+            original disponible.
+          </span>
+        </li>
+
+      </ul>
+
+      <p className="mt-3 text-muted">
+        No hay límite fijo de movimientos. Cualquier recorrido
+        legal que alcance el jaque mate objetivo es válido.
+        Podés intentar igualar o superar la cantidad de
+        movimientos de la partida original.
+      </p>
     </div>
   );
 }
@@ -181,8 +293,8 @@ function GameSession({ puzzle }) {
   const [moves, setMoves] = useState([]);
   const [selected, setSelected] = useState(null);
   const [promotion, setPromotion] = useState(null);
-  const [showSolution, setShowSolution] =
-    useState(false);
+  const [showSolution, setShowSolution] = useState(false);
+  const [showRules, setShowRules] = useState(false);
 
   const [
     showCompletedHistory,
@@ -232,6 +344,10 @@ function GameSession({ puzzle }) {
     originalMoves.length,
     exactMatch
   );
+
+  const revealingOriginal = finished
+    ? showCompletedHistory
+    : showSolution;
 
   function commitMove(move) {
     setMoves((previous) => [
@@ -339,7 +455,7 @@ function GameSession({ puzzle }) {
   return (
     <div className="flex min-w-0 flex-col gap-4">
 
-      {/* Estadísticas y partida original */}
+      {/* Estadísticas e historial */}
 
       <div className="grid grid-cols-2 gap-2 lg:grid-cols-[110px_125px_minmax(0,1fr)]">
 
@@ -356,18 +472,38 @@ function GameSession({ puzzle }) {
         </StatCard>
 
         <StatCard
-          label="Partida original"
+          label={
+            revealingOriginal
+              ? "Partida original"
+              : finished
+                ? "Resultado"
+                : "Historial"
+          }
           className="col-span-2 lg:col-span-1"
+          headerAction={
+            <button
+              type="button"
+              aria-label="Reglas del juego"
+              aria-expanded={showRules}
+              aria-controls="history-rules"
+              onClick={() =>
+                setShowRules((previous) => !previous)
+              }
+              className="inline-flex h-6 w-6 shrink-0 items-center justify-center border border-line font-mono text-xs font-bold text-ink transition-colors hover:bg-ink hover:text-paper"
+            >
+              {showRules ? "×" : "?"}
+            </button>
+          }
         >
           <div aria-live="polite">
 
-            {solved && !showCompletedHistory ? (
+            {solved && !revealingOriginal ? (
 
               <p className="text-sm font-bold leading-snug text-green-700 dark:text-green-400 sm:text-base">
                 {resultMessage}
               </p>
 
-            ) : finished && !showCompletedHistory ? (
+            ) : finished && !revealingOriginal ? (
 
               <p className="text-sm font-medium leading-snug text-accent">
                 La partida terminó en una posición distinta.
@@ -376,15 +512,17 @@ function GameSession({ puzzle }) {
 
             ) : (
 
-              <OriginalHistory
+              <MoveHistory
                 originalMoves={originalMoves}
                 playerHistory={history}
-                revealAll={showSolution || finished}
+                showOriginal={revealingOriginal}
               />
 
             )}
 
           </div>
+
+          {showRules && <HistoryRules />}
         </StatCard>
 
       </div>
@@ -410,7 +548,7 @@ function GameSession({ puzzle }) {
             canDragPiece={({ square }) =>
               Boolean(
                 square &&
-                  game.get(square)?.color === game.turn()
+                game.get(square)?.color === game.turn()
               )
             }
           />
@@ -512,15 +650,12 @@ function GameSession({ puzzle }) {
 }
 
 export default function ChessGame() {
-
-  // Índice del desafío vigente.
   const currentPuzzleIndex = useSyncExternalStore(
     subscribeToDailyChallenge,
     getCurrentPuzzleIndex,
     getServerPuzzleIndex
   );
 
-  // null significa que estamos jugando el desafío vigente.
   const [
     selectedPuzzleIndex,
     setSelectedPuzzleIndex,
